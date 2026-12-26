@@ -1,0 +1,45 @@
+# Blueprint Render: "New > Blueprint" puis choisissez ce dépôt GitHub.
+# Les variables marquées sync:false vous sont demandées pendant la création.
+services:
+  - type: web
+    name: argania-maroc
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22
+      - key: JWT_SECRET
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: BUSINESS_NAME
+        value: Argania Maroc
+      - key: BUSINESS_EMAIL
+        sync: false
+      - key: BUSINESS_PHONE
+        sync: false
+      - key: BUSINESS_WHATSAPP
+        sync: false
+      - key: NOTIFY_EMAIL
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: SMTP_FROM
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false

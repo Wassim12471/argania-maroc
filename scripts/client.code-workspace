@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../client"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../server"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "client"
+	}
+}

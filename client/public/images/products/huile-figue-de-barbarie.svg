@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Huile de figue de barbarie">
+<rect width="600" height="600" fill="#f3e3c3"/>
+<ellipse cx="300" cy="530" rx="140" ry="16" fill="#00000018"/>
+<rect x="255" y="130" width="90" height="70" rx="10" fill="#2f4a3a"/><rect x="285" y="90" width="30" height="50" rx="14" fill="#2f4a3a"/>
+<rect x="265" y="195" width="70" height="30" fill="#e8e2d3"/><rect x="190" y="225" width="220" height="290" rx="40" fill="#b7791f"/>
+<rect x="215" y="330" width="170" height="90" rx="8" fill="#fbf7ef"/>
+<text x="300" y="364" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#2a2620">Huile de figue</text><text x="300" y="394" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#2a2620">de barbarie</text>
+<text x="300" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="15" letter-spacing="3" fill="#fbf7ef">ARGANIA</text>
+</svg>
